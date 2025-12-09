@@ -91,6 +91,7 @@ I will, however, accept PRs on this repo.
 ** Frameworks/ Environments
  - [[https://github.com/JohannesHeidecke/irl-benchmark][IRL-Benchmark]]
  - [[https://github.com/deepmind/ai-safety-gridworlds][AI-Safety Gridworlds]]
+ - [[https://github.com/MirrorDNA-Reflection-Protocol/active-mirror-identity][MirrorDNA]] - A protocol for reflective AI alignment with truth-grounding (FEU), sovereign memory, and multi-model coordination by Paul Desai
 
 ** Talks
 *** Popular
