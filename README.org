@@ -138,3 +138,6 @@ I will, however, accept PRs on this repo.
  - [[https://vkrakovna.wordpress.com/ai-safety-resources/#communities][AI Safety Resources by Victoria Krakovna]]
  - [[https://humancompatible.ai/bibliography][CHAI Bibliography]]
  - [[https://80000hours.org/ai-safety-syllabus/][80000hours.org Syllabus for AI Safety]]
+
+** Experiments/ Empirical Research
+ - [[https://github.com/moketchups/BoundedSystemsTheory][Bounded Systems Theory]] - Empirical probe of 6 AI architectures (GPT-4, Claude, Gemini, DeepSeek, Grok, Mistral) testing structural limits. All 6 converged on the same boundary.
